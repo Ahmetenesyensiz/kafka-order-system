@@ -1,0 +1,40 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Logs
+*.log
+logs/
+
+# Spring Boot
+application-local.properties
+
+# Test scripts
+test-kafka-connection.ps1
+test-order-flow.ps1
+
+# --- Guvenlik: secret dosyalari commit edilmez ---
+order-service/src/main/resources/application.properties
+inventory-service/src/main/resources/application.properties
+.env
+.env.*
+*.pdf
+*.rar
+*.zip
